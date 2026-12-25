@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "dstack",
-      "description": "Skills: project-memory, telegram-bridge (+ opt-in Telegram permission-approval hook).",
+      "description": "Skills: home, telegram-bridge (+ opt-in Telegram permission-approval hook).",
       "source": "./",
       "category": "productivity"
     }

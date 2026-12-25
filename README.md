@@ -6,7 +6,7 @@ A personal collection of [Claude Code](https://claude.com/claude-code) skills.
 
 | Skill | What it does |
 |---|---|
-| [`project-memory`](skills/project-memory/SKILL.md) | Sets up and maintains a durable `memory/` folder (a private git repo) at a workspace root, so any agent with a fresh context can resume the work: project map, user rules, lessons, and per-task status and logs. |
+| [`home`](skills/home/SKILL.md) | Sets up and tidies a project's Home: one repo where agents start, holding its knowledge, decisions, open work, secrets and pointers to other repos. The agent chooses the structure with the bundled [icm-architect](https://github.com/RinDig/icm-architect) (MIT, copied unmodified from commit `8bc2f56`); only `secrets/` has a fixed template. |
 | [`telegram-bridge`](skills/telegram-bridge/SKILL.md) | Lets you talk to a Claude Code session (cloud or local) through your own Telegram bot: finds or asks for the bot token, pairs your chat with a one-time code, waits for messages in a background poller, replies with text, images and files, restarts itself with an hourly scheduled task, and can optionally send permission prompts to Telegram as Allow/Deny buttons. |
 
 ## Install
@@ -17,7 +17,7 @@ dstack is a Claude Code plugin (and its own marketplace). Both skills come with 
 /plugin install dstack --marketplace chulanpro5/dstack
 ```
 
-Skills are then available as `/dstack:project-memory` and `/dstack:telegram-bridge`.
+Skills are then available as `/dstack:home` and `/dstack:telegram-bridge`.
 
 ### Claude Code on the web (cloud sessions)
 
@@ -50,5 +50,5 @@ settings by hand: copy the `PermissionRequest` entry from `hooks/hooks.json` and
 ## Requirements
 
 - `git`
-- [`git-crypt`](https://github.com/AGWA/git-crypt), only if you want encrypted secrets in `memory/secrets/`
+- [`age`](https://age-encryption.org), only if you keep secrets in the Home
 - `python3` (standard library only) for `telegram-bridge`
