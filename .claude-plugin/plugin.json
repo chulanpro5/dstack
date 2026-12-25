@@ -1,6 +1,6 @@
 {
   "name": "dstack",
-  "description": "Personal Claude Code skills: project-home (one repo where a project's agents start, structured with icm-architect) and telegram-bridge (talk to a session through your own Telegram bot, optional Telegram approval of permission prompts).",
+  "description": "Personal Claude Code skills: project-home (one place where a project's agents start, structured with icm-architect) and telegram-bridge (talk to a session through your own Telegram bot, optional Telegram approval of permission prompts).",
   "version": "0.2.0",
   "author": { "name": "chulanpro5" },
   "homepage": "https://github.com/chulanpro5/dstack",

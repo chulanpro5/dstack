@@ -6,7 +6,7 @@ A personal collection of [Claude Code](https://claude.com/claude-code) skills.
 
 | Skill | What it does |
 |---|---|
-| [`project-home`](skills/project-home/SKILL.md) | Sets up and tidies a project's Home (`<project-name>-home`): one repo where agents start, holding its knowledge, decisions, open work, secrets and pointers to other repos. The agent chooses the structure with the bundled [icm-architect](https://github.com/RinDig/icm-architect) (MIT, copied unmodified from commit `8bc2f56`) and cleans it up about once a month; only `cleanup.md` and `secrets/` have a fixed template. |
+| [`project-home`](skills/project-home/SKILL.md) | Sets up and tidies a project's Home (`<project-name>-home`): one place where agents start, inside the repo or as its own repo, holding its knowledge, decisions, open work, secrets and pointers to other repos. The agent chooses the structure with the bundled [icm-architect](https://github.com/RinDig/icm-architect) (MIT, copied unmodified from commit `8bc2f56`) and cleans it up about once a month; only `cleanup.md` and `secrets/` have a fixed template. |
 | [`telegram-bridge`](skills/telegram-bridge/SKILL.md) | Lets you talk to a Claude Code session (cloud or local) through your own Telegram bot: finds or asks for the bot token, pairs your chat with a one-time code, waits for messages in a background poller, replies with text, images and files, restarts itself with an hourly scheduled task, and can optionally send permission prompts to Telegram as Allow/Deny buttons. |
 
 ## Install
