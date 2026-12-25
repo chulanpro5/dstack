@@ -9,9 +9,12 @@ A project's Home is the one place where agents start work on it. It is named `<p
 fresh agent needs to carry on: what the project is, what the user decided, what is in progress, what was learned,
 and where the other repos are (local path, remote).
 
-It can be a folder inside the repo, which is enough when the project is one repo, or a repo of its own beside the
-others. Either way, the `AGENTS.md` of each code repo must point to the Home's entry file. An existing `memory/`
-folder counts as a Home; do not rename or move it unless the user asks.
+It is personal: it belongs to one user and their agents, not to a team. It can be a folder inside the repo, which is
+enough when the project is one repo and only the user works in it, or a private repo of its own beside the others.
+Either way, the `AGENTS.md` of each code repo must point to the Home's entry file. In a repo shared with other people,
+keep the Home and the pointer out of its git: put the pointer in a git-ignored file the agent loads (`CLAUDE.local.md`
+for Claude Code) or in the parent folder's `AGENTS.md`. An existing
+`memory/` folder counts as a Home; do not rename or move it unless the user asks.
 
 The Home is for agents. You decide the structure, following [icm-architect](icm-architect/SKILL.md):
 
