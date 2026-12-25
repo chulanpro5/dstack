@@ -1,14 +1,20 @@
 ---
 name: project-home
-description: Create, use and tidy a project's Home (`<project-name>-home`), the one repo where agents start and where the project's knowledge, decisions, open work, secrets and pointers to its other repos live. Use when the user asks to set up a project home, home repo or project memory; to resume work or save what was decided or learned in a project that has a Home or a `memory/` folder; to add or read a shared secret; when the Home's `cleanup.md` shows no cleanup in the last month; or to restructure or clean up the Home.
+description: Create, use and tidy a project's Home (`<project-name>-home`), the one place where agents start and where the project's knowledge, decisions, open work, secrets and pointers to its other repos live. Use when the user asks to set up a project home, home repo or project memory; to resume work or save what was decided or learned in a project that has a Home or a `memory/` folder; to add or read a shared secret; when the Home's `cleanup.md` shows no cleanup in the last month; or to restructure or clean up the Home.
 ---
 
 # Project home
 
-A project's Home is the one repo where agents start work on it. It is named `<project-name>-home` and holds what a
+A project's Home is the one place where agents start work on it. It is named `<project-name>-home` and holds what a
 fresh agent needs to carry on: what the project is, what the user decided, what is in progress, what was learned,
-and where the other repos are (local path, remote). Code stays in its own repo. An existing `memory/` folder counts
-as a Home; do not rename or move it unless the user asks.
+and where the other repos are (local path, remote).
+
+It is personal: it belongs to one user and their agents, not to a team. It can be a folder inside the repo, which is
+enough when the project is one repo and only the user works in it, or a private repo of its own beside the others.
+Either way, the `AGENTS.md` of each code repo must point to the Home's entry file. In a repo shared with other people,
+keep the Home and the pointer out of its git: put the pointer in a git-ignored file the agent loads (`CLAUDE.local.md`
+for Claude Code) or in the parent folder's `AGENTS.md`. An existing
+`memory/` folder counts as a Home; do not rename or move it unless the user asks.
 
 The Home is for agents. You decide the structure, following [icm-architect](icm-architect/SKILL.md):
 
@@ -37,6 +43,6 @@ Copy these from [template/](template/) into the Home and keep their form:
 
 ## Sync
 
-The Home syncs through a private GitHub repo. Files too heavy for git go to an S3-compatible bucket, with a pointer in
+The Home syncs through a private GitHub repo: its own, or the one it sits in. Files too heavy for git go to an S3-compatible bucket, with a pointer in
 the Home (what it is, where it is). How to set up the bucket is still open: agree it with the user the first time a
 project needs it, and write it down in that Home.
