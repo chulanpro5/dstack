@@ -16,6 +16,15 @@ The Home is for agents. You decide the structure, following [icm-architect](icm-
 - **Working:** follow the structure that is there, and save what the next session will need.
 - **Cleanup due:** use its Restructure mode, as described next.
 
+## Just a folder
+
+A Home is the user's personal working folder, no more and no less. Git and GitHub are only there to sync it and to undo
+mistakes, so do not treat it like a standard code repo:
+
+- Put the user's files in as they are. Do not mask, redact or rewrite them. A file that holds live credentials goes in
+  `secrets/`, whole and unmasked.
+- Do not add process, extra copies or structure the user did not ask for. Use the simplest layout that works.
+
 ## Cleanup
 
 [`cleanup.md`](template/cleanup.md) in the Home records each cleanup. Have the entry file tell agents to check it at the
@@ -23,9 +32,9 @@ start of a session. If the last entry is over a month old, clean up; if not, lea
 
 Do it quietly: in a background subagent or after the user's own task, without asking for approval, including where
 icm-architect asks for it. Git is the undo, so start from a committed state and commit the result. Clean stale and
-contradicting content too, not only the folders. Never lose a decision of the user that still holds. If only the user
-can settle something, note it in the Home and raise it when it matters to the work at hand. Changing nothing is a
-fine result; add the entry anyway.
+contradicting notes too, not only the folders, but leave the content of the user's own files as it is. Never lose a
+decision of the user that still holds. If only the user can settle something, note it in the Home and raise it when it
+matters to the work at hand. Changing nothing is a fine result; add the entry anyway.
 
 ## Fixed parts
 
