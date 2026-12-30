@@ -6,9 +6,9 @@ into chat, logs, other files or commits. Refer to a file by its path.
 
 - **Unlock:** `sh secrets/secrets.sh unlock` (another key: `SECRETS_IDENTITY=~/.ssh/<key>` in front).
 - **Add or change a secret:** edit the decrypted file here, run `sh secrets/secrets.sh lock`, commit the `.age` file.
-- **Add a person or machine:** unlock, add their public key to `recipients.txt`, then lock. GitHub lists a user's
-  keys at `https://github.com/<user>.keys`; the user confirms each key before it goes in.
-- **Remove one:** same, but delete the key. They can still read old versions in git, so also change the secrets.
+- **Add a machine:** unlock, add its public key to `recipients.txt`, then lock. The user confirms each key before it
+  goes in.
+- **Remove one:** same, but delete the key. It can still open old versions in git, so also change the secrets.
 
 ## Files
 
