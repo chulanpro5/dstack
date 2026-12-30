@@ -13,8 +13,17 @@ as a Home; do not rename or move it unless the user asks.
 The Home is for agents. You decide the structure, following [icm-architect](icm-architect/SKILL.md):
 
 - **No Home yet:** use its Build mode, then add the fixed parts below.
-- **Working:** follow the structure that is there, and save what the next session will need.
+- **Working:** follow the structure that is there, and keep the Home [persistent](#persistent).
 - **Cleanup due:** use its Restructure mode, as described next.
+
+## Persistent
+
+The Home exists so the project outlives any one session. A session can end at any moment, and its chat, its memory and
+its working files may go with it. When that happens, a fresh agent that reads only the Home should carry on where this
+one stopped, without asking the user again and without losing anything the user decided. So whatever would be lost if
+this session ended now belongs in the Home now, not at the end.
+
+Give the Home's entry file this purpose too, because agents often work in a Home without loading this skill.
 
 ## Just a folder
 
